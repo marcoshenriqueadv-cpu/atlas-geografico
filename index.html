@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATLAS DATA — Plataforma Mundial de Dados</title>
+  <meta name="description" content="ATLAS DATA: explore, compare, analise e visualize dados geográficos, demográficos, econômicos, sociais, políticos, de infraestrutura e ambientais de todos os países e territórios.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="vendor/d3.min.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <a class="brand" href="#/"><span class="brand-globe">🌍</span><span class="brand-name">ATLAS<b>DATA</b></span><span class="brand-ver">v1.0</span></a>
+    <div class="search-wrap">
+      <input id="globalSearch" type="search" placeholder="Pesquisar país, estado, cidade, rio, montanha, indicador…  (Ctrl+K)" autocomplete="off" aria-label="Pesquisa global">
+      <div id="searchResults" class="search-results" hidden></div>
+    </div>
+    <div class="topbar-actions">
+      <a class="icon-btn" href="#/aleatorio" title="Território aleatório">🎲</a>
+      <a class="icon-btn" href="#/favoritos" title="Favoritos">★</a>
+      <button class="icon-btn" id="themeToggle" title="Alternar tema claro/escuro">◐</button>
+    </div>
+  </header>
+  <nav class="sidebar" id="sidebar" aria-label="Menu principal"></nav>
+  <main id="view" class="view" tabindex="-1"><div class="loading">Carregando dados do planeta…</div></main>
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
