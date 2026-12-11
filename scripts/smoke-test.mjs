@@ -57,7 +57,7 @@ if (!pw) { console.log('Playwright não encontrado — testes de navegador ignor
 else {
   const srv = spawn(process.execPath, [join(ROOT, 'scripts/serve.mjs')], { env: { ...process.env, PORT: '8099' }, stdio: 'ignore' });
   await new Promise((r) => setTimeout(r, 800));
-  const routes = ['', 'explorar', 'mapas', 'globo', 'mapas?modo=tematico&ind=gdp_pc', 'comparar?ids=BRA,ARG,CHL', 'rankings?ind=life_exp', 'graficos?tipo=dispersao', 'tabela', 'ferramentas', 'categoria/ambiente', 'subdivisoes', 'subdivisoes/USA', 'cidades', 'fisica', 'fisica?tab=oceanos', 'geopolitica', 'geopolitica?tab=disputas', 'organizacoes?org=EU', 'historia', 'quiz', 'quiz?modo=maior', 'dados', 'fontes', 'favoritos', 'pais/BRA', 'pais/BRA?tab=historico', 'pais/UNK', 'pais/GRL', 'aleatorio'];
+  const routes = ['', 'explorar', 'mapas', 'globo', 'mapas?modo=tematico&ind=gdp_pc', 'comparar?ids=BRA,ARG,CHL', 'rankings?ind=life_exp', 'graficos?tipo=dispersao', 'tabela', 'ferramentas', 'categoria/ambiente', 'subdivisoes', 'subdivisoes/USA', 'cidades', 'fisica', 'fisica?tab=oceanos', 'geopolitica', 'geopolitica?tab=disputas', 'organizacoes?org=EU', 'historia', 'jogo', 'jogo?modo=campanha&fase=%C3%81frica', 'jogo?modo=relogio', 'jogo?modo=diario', 'jogo?modo=maiormenor', 'jogo?modo=capitais', 'jogo?modo=mapamudo&cont=Oceania', 'quiz', 'dados', 'fontes', 'favoritos', 'pais/BRA', 'pais/BRA?tab=historico', 'pais/UNK', 'pais/GRL', 'aleatorio'];
   const b = await pw.chromium.launch();
   const p = await b.newPage({ viewport: { width: 1280, height: 860 } });
   const errs = [];

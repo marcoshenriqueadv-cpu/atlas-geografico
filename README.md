@@ -34,7 +34,7 @@ npm run serve          # http://localhost:8080  (ou: python3 -m http.server 8080
 | Geopolítica | `#/geopolitica` | Status de soberania, dependências, reconhecimento limitado, áreas disputadas, enclaves/exclaves, independências, fronteiras terrestres, Antártida |
 | Organizações | `#/organizacoes` | 234 organizações, membros, mapa, população/PIB somados |
 | Mapas históricos | `#/historia` | 30 épocas de 2000 a.C. a 2010, animação, busca de entidades |
-| Desafios | `#/quiz` | Bandeiras, capitais, maior ou menor (dados reais), onde fica no mapa, continente; recorde salvo no navegador |
+| Jogo ATLAS | `#/jogo` | Campanha “Volta ao Mundo” por continentes (vidas, estrelas, desbloqueio), contra o relógio, desafio diário com resultado compartilhável, maior ou menor em sequência, “onde fica a capital?” (pontos pela distância), mapa mudo; XP, níveis e 12 conquistas salvos no navegador |
 | Catálogo / Fontes | `#/dados`, `#/fontes` | Todos os 173 indicadores com cobertura e anos; fontes, licenças e metodologia |
 
 Também: busca global (Ctrl+K ou `/`) por país, subdivisão, cidade, montanha, rio, lago, organização, região física, mar e indicador; favoritos; território aleatório; tema claro/escuro; todas as visões são endereçáveis por URL (compartilháveis).

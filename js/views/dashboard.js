@@ -18,7 +18,7 @@ export async function render(el) {
   el.innerHTML = `
     <div class="page-head"><div><h1>Painel mundial</h1>
       <p>Visão geral do planeta com dados oficiais de ${store.meta.sources.length - 1} fontes abertas. Clique em qualquer país do mapa para abrir sua ficha completa, ou use a pesquisa (Ctrl+K).</p></div>
-      <div class="row"><a class="btn" href="#/mapas">🗺️ Abrir mapas</a><a class="btn" href="#/comparar">⚖️ Comparar</a><a class="btn primary" href="#/quiz">🎯 Jogar</a></div></div>
+      <div class="row"><a class="btn" href="#/mapas">🗺️ Abrir mapas</a><a class="btn" href="#/comparar">⚖️ Comparar</a><a class="btn primary" href="#/jogo">🎮 Jogar</a></div></div>
     <div class="grid g4 mb">
       ${kpi('População mundial', pop ? compact(pop[1]) : '—', pop ? `${pop[0]} · Banco Mundial` : '')}
       ${kpi('PIB mundial (nominal)', gdp ? 'US$ ' + compact(gdp[1]) : '—', gdp ? `${gdp[0]} · Banco Mundial` : '')}

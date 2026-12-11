@@ -237,3 +237,49 @@ table.data td.rank { color: var(--text-muted); width: 40px; }
 @media print { .topbar, .sidebar, .controls, .map-ctrl { display: none !important; } .view { margin: 0; padding: 0; } }
 .good { color: var(--good); font-weight: 600; }
 .bad { color: var(--critical); font-weight: 600; }
+
+/* ---------- Jogo ATLAS ---------- */
+.g-player { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.g-avatar { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-size: 1.5rem; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--accent), var(--accent-2)); flex: none; }
+.g-xpbar { height: 10px; border-radius: 6px; background: var(--surface-2); margin: 6px 0 4px; overflow: hidden; max-width: 420px; }
+.g-xpbar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: 6px; }
+.g-stats { display: flex; gap: 22px; }
+.g-stats div { display: flex; flex-direction: column; align-items: center; }
+.g-stats b { font-size: 1.3rem; }
+.g-stats span { font-size: .72rem; color: var(--text-secondary); }
+.g-mode { display: flex; gap: 14px; align-items: flex-start; color: var(--text-primary); transition: transform .12s, border-color .12s; }
+.g-mode:hover, .g-level:not(.locked):hover { transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
+.g-mode p { margin: 4px 0 6px; font-size: .85rem; }
+.g-mode-ico { font-size: 2rem; line-height: 1; }
+.g-level { text-align: center; color: var(--text-primary); display: flex; flex-direction: column; align-items: center; gap: 4px; transition: transform .12s; }
+.g-level.locked { opacity: .55; }
+.g-stars span { color: var(--border); font-size: 1.3rem; }
+.g-stars span.on { color: #f2a600; }
+.g-stars.big span { font-size: 2.6rem; }
+.g-ach { display: flex; gap: 12px; align-items: center; opacity: .55; }
+.g-ach.got { opacity: 1; border-color: #f2a600; }
+.g-hud { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 1rem; padding: 10px 16px; }
+.g-q { position: relative; }
+.g-tag { display: inline-block; font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 10px; }
+.g-prompt { font-size: 1.25rem; margin: 10px 0 14px; }
+.g-visual { margin-bottom: 14px; }
+.g-flag { width: 260px; max-width: 80%; height: 170px; object-fit: contain; filter: drop-shadow(0 1px 3px rgba(0,0,0,.25)); }
+.g-flag.sm { width: 120px; height: 80px; }
+.g-sil { width: 300px; max-width: 90%; height: 210px; }
+.g-sil path { fill: var(--accent); stroke: var(--surface-1); stroke-width: .5; }
+.g-timer { height: 6px; background: var(--surface-2); border-radius: 4px; overflow: hidden; margin: 0 0 14px; }
+.g-timer.big { height: 10px; margin-top: 10px; }
+.g-timer i { display: block; height: 100%; width: 100%; background: var(--accent); transition: width .1s linear; }
+.g-timer i.low { background: var(--critical); }
+.g-fb { margin-top: 14px; min-height: 10px; }
+.g-verdict { font-size: 1.15rem; margin-bottom: 6px; }
+.g-explain { color: var(--text-secondary); }
+.g-big { font-size: 3.4rem; }
+.g-grid { font-size: 1.4rem; letter-spacing: 2px; margin: 8px 0; }
+.g-hl { display: grid; grid-template-columns: 1fr auto 1fr; gap: 16px; align-items: center; }
+.g-hl-card { background: var(--surface-1); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; text-align: center; min-height: 260px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+.g-hl-card h3 { margin: 6px 0 0; }
+.g-hl-val { font-size: 1.7rem; font-weight: 700; margin: 6px 0; }
+.g-vs { font-weight: 800; font-size: 1.3rem; color: var(--text-secondary); }
+.quiz-opts button:disabled { cursor: default; }
+@media (max-width: 760px) { .g-hl { grid-template-columns: 1fr; } .g-stats { gap: 12px; } }
